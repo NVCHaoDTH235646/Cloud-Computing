@@ -1,6 +1,6 @@
 {
-  "name": "day-1",
-  "version": "1.0.0",
+  "name": "Devops Hand-ons Project",
+  "version": "1.1.0",
   "description": "Devops Practical Project with Git branches ",
   "main": "index.js",
   "scripts": {
