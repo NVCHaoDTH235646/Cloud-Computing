@@ -35,6 +35,25 @@ class AuthService {
       message: "Username or Password is incorrect!",
     };
   }
+
+  validateLogin(email, password) {
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+      return {
+        success: false,
+        message: "Email is invalid",
+      };
+    }
+
+    if (password.length < 8) {
+      return { success: false, message: "Password has at least 8 characters" };
+    }
+
+    return {
+      success: true,
+      message: "Your information is valid!",
+    };
+  }
 }
 
 module.export = AuthService;
