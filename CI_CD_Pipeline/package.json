@@ -1,0 +1,16 @@
+{
+  "name": "my-js-app",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "jest --coverage",
+    "lint": "eslint src/**/*.js",
+    "build": "webpack --mode production",
+    "deploy:dev": "node deploy-scripts/dev-deploy.js",
+    "deploy:prod": "node deploy-scripts/prod-deploy.js"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0",
+    "webpack": "^5.0.0"
+  }
+}
