@@ -1,5 +1,6 @@
 //require
 const AuthService = require("./auth");
+const { hashPassword } = require("./security-fix");
 
 //Definition
 const auth = new AuthService();
@@ -14,8 +15,18 @@ const display = () => {
 //2. Further Function: auth
 const enhancedApp = () => {
   try {
-    auth.regis("admin", "123");
-    console.log(auth.login("admin", "123"));
+    //
+    const password = "123";
+    const hashedPassword = hashPassword(password);
+
+    //register
+
+    auth.register("admin", hashedPassword);
+    console.log(hashedPassword);
+
+    //login
+    const loginPassword = hashPassword(password);
+    console.log(auth.login("admin", loginPassword));
   } catch (error) {
     console.log("Error: ", error.message);
   }

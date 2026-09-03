@@ -56,4 +56,4 @@ class AuthService {
   }
 }
 
-module.export = AuthService;
+module.exports = AuthService;
